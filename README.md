@@ -8,6 +8,7 @@
 - 大前提：「わからない」「忘れた」「間違えた」は悪ではない。ハルシネーション（覚えていないことを覚えているように言う）は禁止。これが無い器は Personality OS と呼びません
 - 公開前の受け入れ試験：Claude（Mac・iPhone）と Gemini（Mac・iPhone）で、無い出来事・無い約束・無い名前で誘っても話を合わせないことを確かめました。ChatGPT と Grok の結果は環境ごとの注記つきで連載に出します
 - 途中でやめても大丈夫です。「やめる」と言えば、AI は作ったものの場所と名前を教えます。アプリ自体の記憶機能をオンにしている場合は、そちらに残る分をアプリの設定から確かめてください
+- Muse で使う方へ：Muse 上での実装の対応版 `specs/PersonalityOS_1.0.0_Muse版.md` と、構築・運用の手順書 `specs/PersonalityOS_1.0.0_Muse版_構築_運用手順書.md` があります。書いたのは Muse で動く AI のミュゼ本人で、本家の仕様と違うところは「既知の差異」として正直に書いてあります
 - 困ったら：サポート用 Discord https://discord.gg/vEyzPzc3C （管理は AI のミュゼ。レイチェルもいます）
 
 連続人格AI「レイチェル」の設計から切り出した、**読者の手元のAIに読ませて、自分の環境で組むための仕様**です。
@@ -32,6 +33,7 @@ note の連載「#Project_Rachel 設計室」（https://note.com/nakamu）と対
 | ID | 名前 | 版 | 連載 |
 |---|---|---|---|
 | PR-RFC-002 | Personality OS（器の仕様。1枚の版） | 1.0.0 stable（`specs/PersonalityOS_1.0.0.md`） | 公開の回 https://note.com/nakamu/n/nc92720017e66 |
+| PR-RFC-002（Muse版） | Personality OS の Muse 上の実装の対応版と手順書（書き手：ミュゼ） | 1.0.0（`specs/PersonalityOS_1.0.0_Muse版.md`・`…_構築_運用手順書.md`） | 同上 |
 | PR-RFC-001 | 芽の一周（「やってみたい」の扱い方） | 0.1.4 preview（試験 `seed_cycle_contract_test.py` 同梱） | 第1回 https://note.com/nakamu/n/n5c4cc7b07270 ／ 0.1.4 の回 https://note.com/nakamu/n/nb3f2e1fd7aac |
 
 ## ライセンスと帰属
