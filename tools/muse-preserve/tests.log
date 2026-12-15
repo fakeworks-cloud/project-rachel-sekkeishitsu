@@ -1,0 +1,19 @@
+test_alerts (__main__.Checks.test_alerts) ... ok
+test_ambiguity (__main__.Checks.test_ambiguity) ... ok
+test_cli (__main__.Checks.test_cli) ... ok
+test_date_parent (__main__.Checks.test_date_parent) ... ok
+test_empty (__main__.Checks.test_empty) ... ok
+test_exclusions (__main__.Checks.test_exclusions) ... ok
+test_legacy (__main__.Checks.test_legacy) ... ok
+test_more_exclusions (__main__.Checks.test_more_exclusions) ... ok
+test_partial (__main__.Checks.test_partial) ... ok
+test_partial_write (__main__.Checks.test_partial_write) ... ok
+test_public_store (__main__.Checks.test_public_store) ... ok
+test_same_count (__main__.Checks.test_same_count) ... ok
+test_unreadable (__main__.Checks.test_unreadable) ... ok
+test_wrapped (__main__.Checks.test_wrapped) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.341s
+
+OK
