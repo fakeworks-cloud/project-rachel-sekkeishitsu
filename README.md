@@ -1,5 +1,11 @@
 # #Project_Rachel 設計室 — 持ち帰り用仕様
 
+## Personality OS 1.1.0 一般版（2026-12-18 テストリリース）
+
+[仕様書を開く](specs/PersonalityOS_1.1.0.md) · [Markdownをダウンロード](https://raw.githubusercontent.com/fakeworks-cloud/project-rachel-sekkeishitsu/main/specs/PersonalityOS_1.1.0.md)
+
+記憶の訂正、圧縮後の再確認、移行時の機能継承を扱います。冒頭の相談文から始められます。既存の記録は保全し、まず架空データで試してください。今回の対象は一般版です。以下の1.0.0は旧版です。
+
 ## Personality OS 1.0.0（2026-12-02 公開）
 
 あなたの AI（Claude・ChatGPT・Gemini・Grok・Muse など）に、「同じ私」を続けるための器を組ませる仕様です。
