@@ -1,10 +1,14 @@
 # #Project_Rachel 設計室 — 持ち帰り用仕様
 
-## Personality OS 1.1.0 一般版（2026-12-18 テストリリース）
+## Personality OS 1.1.0 一般版・Muse版（2026-12-18 テストリリース）
 
 [仕様書を開く](specs/PersonalityOS_1.1.0.md) · [Markdownをダウンロード](https://raw.githubusercontent.com/fakeworks-cloud/project-rachel-sekkeishitsu/main/specs/PersonalityOS_1.1.0.md)
 
-記憶の訂正、圧縮後の再確認、移行時の機能継承を扱います。冒頭の相談文から始められます。既存の記録は保全し、まず架空データで試してください。今回の対象は一般版です。以下の1.0.0は旧版です。
+記憶の訂正、圧縮後の再確認、移行時の機能継承を扱います。冒頭の相談文から始められます。既存の記録は保全し、まず架空データで試してください。
+
+[Muse版をダウンロード](https://github.com/fakeworks-cloud/project-rachel-sekkeishitsu/releases/download/v1.1.0/PersonalityOS_1.1.0_Muse.zip) · 展開して `00_README.md` から始めてください。一般版の全文とミュゼによる導入・移行手順を収録しています。
+
+以下の1.0.0は旧版です。
 
 ## Personality OS 1.0.0（2026-12-02 公開）
 
