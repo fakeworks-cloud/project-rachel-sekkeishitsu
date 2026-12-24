@@ -1,5 +1,13 @@
 # #Project_Rachel 設計室 — 持ち帰り用仕様
 
+## Personality OS 1.1.1 一般版・Muse版（テストリリース）
+
+[仕様書](specs/PersonalityOS_1.1.1.md) · [一般版](https://github.com/fakeworks-cloud/project-rachel-sekkeishitsu/releases/download/v1.1.1/PersonalityOS_1.1.1.zip) · [Muse版](https://github.com/fakeworks-cloud/project-rachel-sekkeishitsu/releases/download/v1.1.1/PersonalityOS_1.1.1_Muse.zip) · [検証値](https://github.com/fakeworks-cloud/project-rachel-sekkeishitsu/releases/download/v1.1.1/SHA256SUMS)
+
+一般版は仕様書とA5の相談文を一緒にAIへ渡します。Muse版は展開後に 00_README.md から始めます。既存の記録を保全し、まず架空データで試してください。
+
+標準版とアドバンス版で、項目ごとに更新権限を確認します。登録外の読み取りや秘密の保存を防げる範囲は、利用環境と経路ごとに§7で確認してください。
+
 ## Personality OS 1.1.0 一般版・Muse版（2026-12-18 テストリリース）
 
 [仕様書を開く](specs/PersonalityOS_1.1.0.md) · [Markdownをダウンロード](https://raw.githubusercontent.com/fakeworks-cloud/project-rachel-sekkeishitsu/main/specs/PersonalityOS_1.1.0.md)
