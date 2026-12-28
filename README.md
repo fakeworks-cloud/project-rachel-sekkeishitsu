@@ -1,4 +1,4 @@
-# #Project_Rachel 設計室 — 持ち帰り用仕様
+# Personality OS
 
 ## Personality OS 1.1.1 一般版・Muse版（テストリリース）
 
